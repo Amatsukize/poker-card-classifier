@@ -6,3 +6,4 @@ Pillow
 pandas
 timm
 ultralytics
+opencv-python-headless
